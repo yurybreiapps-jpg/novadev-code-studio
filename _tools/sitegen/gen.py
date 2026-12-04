@@ -105,6 +105,7 @@ def page(*, path, title, desc, canonical, depth, head, sections, cta=None,
       </a>
       <div class="footer-legal">
         <p>Copyright <span id="currentYear"></span> NovaDev Code Studio &middot; novadevcodestudio.com. All rights reserved.</p>
+        <p class="footer-hk">For app developers: <a href="https://happykeywords.com/" target="_blank" rel="noopener">HappyKeywords, App Store keyword research for Mac &rarr;</a></p>
         <nav class="footer-textlinks" aria-label="Footer links"><a href="mailto:support@novadevcodestudio.com">Support</a></nav>
       </div>
 {SOCIAL_ROW}    </div>
