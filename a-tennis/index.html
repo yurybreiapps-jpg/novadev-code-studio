@@ -503,6 +503,48 @@
     .trust-chips a:hover,
     .trust-chips a:focus-visible { background: rgba(255, 255, 255, 0.92); outline: none; }
 
+    /* Press badge: "As featured in" — text only, no publication logo. */
+    .press-badge {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-top: 26px;
+      padding: 18px 22px;
+      max-width: 560px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #0b1440 0%, #1b2a6b 100%);
+      color: #fff;
+      text-decoration: none;
+      box-shadow: 0 18px 44px rgba(11, 20, 64, 0.28);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .press-badge:hover,
+    .press-badge:focus-visible { transform: translateY(-2px); box-shadow: 0 24px 54px rgba(11, 20, 64, 0.34); outline: none; }
+    .press-badge:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+    .press-badge .pb-mark {
+      flex: none;
+      display: grid;
+      place-items: center;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--lime);
+      color: #0b1440;
+    }
+    .press-badge .pb-mark svg { width: 30px; height: 30px; }
+    .press-badge .pb-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .press-badge .pb-kicker { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lime); }
+    .press-badge .pb-name { font-family: var(--serif); font-size: 1.55rem; line-height: 1.15; font-weight: 500; }
+    .press-badge .pb-quote { font-size: 0.92rem; line-height: 1.4; color: rgba(255, 255, 255, 0.82); }
+    .press-badge .pb-cta { font-size: 0.86rem; font-weight: 700; color: var(--lime); margin-top: 2px; }
+    @media (max-width: 520px) {
+      .press-badge { gap: 14px; padding: 16px; border-radius: 18px; }
+      .press-badge .pb-mark { width: 46px; height: 46px; }
+      .press-badge .pb-mark svg { width: 24px; height: 24px; }
+      .press-badge .pb-name { font-size: 1.28rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { .press-badge { transition: none; } .press-badge:hover { transform: none; } }
+
     .hero-visual {
       position: relative;
       display: grid;
@@ -1321,6 +1363,15 @@
             <span><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.5 7.5a1 1 0 0 1-1.4 0L3.3 9.7a1 1 0 1 1 1.4-1.4l3.8 3.8 6.8-6.8a1 1 0 0 1 1.4 0Z"/></svg> No sign-up needed</span>
             <span><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.5 7.5a1 1 0 0 1-1.4 0L3.3 9.7a1 1 0 1 1 1.4-1.4l3.8 3.8 6.8-6.8a1 1 0 0 1 1.4 0Z"/></svg> Live on the App Store</span>
           </div>
+          <a class="press-badge" href="https://australianapplenews.com/2026/12/07/ai-tennis-swing-coach-scores-your-swing/" target="_blank" rel="noopener" aria-label="As featured in Australian Apple News: read the article">
+            <span class="pb-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12a2 2 0 0 1 2 2v12a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V4z"/><path d="M18 8h2v10a2 2 0 0 1-2 2"/><path d="M8 8h6M8 12h6M8 16h4"/></svg></span>
+            <span class="pb-text">
+              <span class="pb-kicker">As featured in</span>
+              <span class="pb-name">Australian Apple News</span>
+              <span class="pb-quote">&ldquo;AI Tennis Swing Coach scores your swing and tells you what to fix&rdquo;</span>
+              <span class="pb-cta">Read the article &rarr;</span>
+            </span>
+          </a>
         </div>
 
         <div class="hero-visual">
